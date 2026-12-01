@@ -1,0 +1,23 @@
+{
+  "name": "LactoCeleiro - Recolha de Leite",
+  "short_name": "Recolha Leite",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#4a7c3f",
+  "theme_color": "#4a7c3f",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "scope": "./"
+}
